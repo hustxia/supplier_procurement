@@ -1,0 +1,24 @@
+# 构建产物与依赖
+target/
+node_modules/
+dist/
+build/
+*.jar
+*.war
+*.log
+logs/
+
+# IDE / 系统
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 本机私有配置（数据库密码等）
+application-local.yml
+
+# 生成器备份与校验产物
+.gen-artifacts/
+.gen-backup/
+.gen-verify/

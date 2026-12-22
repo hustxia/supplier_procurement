@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="云链智采 Logo">
+  <defs>
+    <linearGradient id="ccBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A3A6B"/>
+      <stop offset="0.55" stop-color="#0F5BA8"/>
+      <stop offset="1" stop-color="#1492C8"/>
+    </linearGradient>
+    <linearGradient id="ccTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6DF0DE"/>
+      <stop offset="1" stop-color="#0FB5A4"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#ccBg)"/>
+  <rect x="2.6" y="2.6" width="58.8" height="58.8" rx="15.4" fill="none" stroke="#ffffff" stroke-opacity="0.2"/>
+  <!-- 供应链双链环：供应商节点 <-> 采购方节点 -->
+  <rect x="11" y="33" width="16" height="16" rx="5" transform="rotate(-45 19 41)" fill="none" stroke="#ffffff" stroke-width="3.4" opacity="0.95"/>
+  <rect x="37" y="9" width="16" height="16" rx="5" transform="rotate(-45 45 17)" fill="none" stroke="url(#ccTeal)" stroke-width="3.4"/>
+  <!-- 协同链路 -->
+  <path d="M22.5 37.5 L28.5 31.5" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" opacity="0.95"/>
+  <path d="M35.5 28.5 L41.5 22.5" stroke="url(#ccTeal)" stroke-width="4.4" stroke-linecap="round"/>
+  <!-- 中心协同枢纽 -->
+  <circle cx="32" cy="32" r="7.6" fill="#ffffff"/>
+  <circle cx="32" cy="32" r="3.6" fill="#0F5BA8"/>
+  <!-- 右下质检/达成勾 -->
+  <path d="M40 44 L44.5 48.5 L53 38.5" fill="none" stroke="#6DF0DE" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
